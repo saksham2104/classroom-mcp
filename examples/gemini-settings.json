@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "classroom": {
+      "command": "classroom-mcp"
+    }
+  }
+}

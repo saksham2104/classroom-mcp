@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+.DS_Store
+# Never commit a browser profile, cookies or downloads
+chrome-profile/
+cache/
+*.png

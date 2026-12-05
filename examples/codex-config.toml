@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.classroom]
+command = "classroom-mcp"
+# env = { CLASSROOM_MCP_READ_ONLY = "1" }

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "classroom": {
+      "command": "classroom-mcp",
+      "env": {
+        "CLASSROOM_MCP_ACCOUNT": "0"
+      }
+    }
+  }
+}
